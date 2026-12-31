@@ -1,0 +1,366 @@
+{
+ "updated_at": "2026-12-31 09:23",
+ "source": "康樂及文化事務署公眾游泳池實時入場人數",
+ "pools": [
+  {
+   "district": "中西區",
+   "name": "堅尼地城游泳池",
+   "status": "開放",
+   "capacity": 364,
+   "current": 151,
+   "available": 213
+  },
+  {
+   "district": "中西區",
+   "name": "中山紀念公園游泳池",
+   "status": "開放",
+   "capacity": 1041,
+   "current": 150,
+   "available": 891
+  },
+  {
+   "district": "灣仔",
+   "name": "摩理臣山游泳池",
+   "status": "開放",
+   "capacity": 900,
+   "current": 41,
+   "available": 859
+  },
+  {
+   "district": "灣仔",
+   "name": "維多利亞公園游泳池",
+   "status": "開放",
+   "capacity": 1037,
+   "current": 49,
+   "available": 988
+  },
+  {
+   "district": "東區",
+   "name": "港島東游泳池",
+   "status": "開放",
+   "capacity": 203,
+   "current": 39,
+   "available": 164
+  },
+  {
+   "district": "東區",
+   "name": "柴灣游泳池",
+   "status": "關閉",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "東區",
+   "name": "小西灣游泳池",
+   "status": "開放",
+   "capacity": 582,
+   "current": 106,
+   "available": 476
+  },
+  {
+   "district": "南區",
+   "name": "包玉剛游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "深水埗",
+   "name": "荔枝角公園游泳池",
+   "status": "開放",
+   "capacity": 1533,
+   "current": 293,
+   "available": 1240
+  },
+  {
+   "district": "深水埗",
+   "name": "李鄭屋游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "深水埗",
+   "name": "深水埗公園游泳池",
+   "status": "開放",
+   "capacity": 833,
+   "current": 83,
+   "available": 750
+  },
+  {
+   "district": "九龍城",
+   "name": "大環山游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "九龍城",
+   "name": "何文田游泳池",
+   "status": "開放",
+   "capacity": 156,
+   "current": 33,
+   "available": 123
+  },
+  {
+   "district": "九龍城",
+   "name": "九龍仔游泳池",
+   "status": "開放",
+   "capacity": 833,
+   "current": 126,
+   "available": 707
+  },
+  {
+   "district": "黃大仙",
+   "name": "摩士公園游泳池",
+   "status": "開放",
+   "capacity": 700,
+   "current": 167,
+   "available": 533
+  },
+  {
+   "district": "黃大仙",
+   "name": "斧山道游泳池",
+   "status": "開放",
+   "capacity": 453,
+   "current": 47,
+   "available": 406
+  },
+  {
+   "district": "觀塘",
+   "name": "佐敦谷游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "觀塘",
+   "name": "觀塘游泳池",
+   "status": "開放",
+   "capacity": 1333,
+   "current": 418,
+   "available": 915
+  },
+  {
+   "district": "觀塘",
+   "name": "藍田游泳池",
+   "status": "開放",
+   "capacity": 582,
+   "current": 119,
+   "available": 463
+  },
+  {
+   "district": "油尖旺",
+   "name": "九龍公園游泳池",
+   "status": "開放",
+   "capacity": 654,
+   "current": 195,
+   "available": 459
+  },
+  {
+   "district": "油尖旺",
+   "name": "大角咀游泳池",
+   "status": "開放",
+   "capacity": 250,
+   "current": 44,
+   "available": 206
+  },
+  {
+   "district": "葵青",
+   "name": "葵盛游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "葵青",
+   "name": "北葵涌賽馬會游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "葵青",
+   "name": "青衣游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "葵青",
+   "name": "青衣西南游泳池",
+   "status": "開放",
+   "capacity": 125,
+   "current": 42,
+   "available": 83
+  },
+  {
+   "district": "荃灣",
+   "name": "荃景圍胡忠游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "荃灣",
+   "name": "城門谷游泳池",
+   "status": "開放",
+   "capacity": 404,
+   "current": 184,
+   "available": 220
+  },
+  {
+   "district": "屯門",
+   "name": "屯門游泳池",
+   "status": "開放",
+   "capacity": 541,
+   "current": 98,
+   "available": 443
+  },
+  {
+   "district": "屯門",
+   "name": "賽馬會仁愛堂游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "屯門",
+   "name": "屯門西北游泳池",
+   "status": "開放",
+   "capacity": 282,
+   "current": 114,
+   "available": 168
+  },
+  {
+   "district": "元朗",
+   "name": "元朗游泳池",
+   "status": "開放",
+   "capacity": 700,
+   "current": 59,
+   "available": 641
+  },
+  {
+   "district": "元朗",
+   "name": "天水圍游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "元朗",
+   "name": "屏山天水圍游泳池",
+   "status": "開放",
+   "capacity": 250,
+   "current": 40,
+   "available": 210
+  },
+  {
+   "district": "元朗",
+   "name": "天秀路游泳池",
+   "status": "開放",
+   "capacity": 426,
+   "current": 44,
+   "available": 382
+  },
+  {
+   "district": "北區",
+   "name": "粉嶺游泳池",
+   "status": "開放",
+   "capacity": 800,
+   "current": 81,
+   "available": 719
+  },
+  {
+   "district": "北區",
+   "name": "上水游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "大埔",
+   "name": "大埔游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "大埔",
+   "name": "東昌街游泳池",
+   "status": "開放",
+   "capacity": 618,
+   "current": 156,
+   "available": 462
+  },
+  {
+   "district": "沙田",
+   "name": "沙田賽馬會游泳池",
+   "status": "開放",
+   "capacity": 830,
+   "current": 77,
+   "available": 753
+  },
+  {
+   "district": "沙田",
+   "name": "顯田游泳池",
+   "status": "開放",
+   "capacity": 450,
+   "current": 128,
+   "available": 322
+  },
+  {
+   "district": "沙田",
+   "name": "馬鞍山游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "西貢",
+   "name": "將軍澳游泳池",
+   "status": "開放",
+   "capacity": 416,
+   "current": 68,
+   "available": 348
+  },
+  {
+   "district": "西貢",
+   "name": "西貢游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "離島",
+   "name": "梅窩游泳池",
+   "status": "年度維修",
+   "capacity": null,
+   "current": null,
+   "available": null
+  },
+  {
+   "district": "離島",
+   "name": "東涌游泳池",
+   "status": "開放",
+   "capacity": 833,
+   "current": 92,
+   "available": 741
+  }
+ ]
+}
