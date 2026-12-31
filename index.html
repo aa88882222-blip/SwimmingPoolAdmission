@@ -161,7 +161,10 @@ async function fetchLive(){
   for(let attempt = 0; attempt < 3; attempt++){
     try{
       const proxy = "https://api.allorigins.win/raw?url=" + encodeURIComponent(LCSD_URL) + "&t=" + Date.now();
-      const res = await fetch(proxy);
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 8000);
+      const res = await fetch(proxy, {signal: ctrl.signal});
+      clearTimeout(timer);
       if(!res.ok) throw new Error(res.status);
       const parsed = parsePools(await res.text());
       if(parsed.length < 30) throw new Error("parse");
@@ -175,20 +178,25 @@ async function fetchBackup(){
   if(!res.ok) throw new Error(res.status);
   return await res.json();
 }
+function applyData(data){
+  pools = data.pools;
+  document.getElementById("updated").textContent = "最後更新 " + data.updated_at;
+  document.getElementById("error").style.display = "none";
+  renderBoard();
+  if(document.getElementById("view-settings").style.display !== "none") renderSettings();
+}
 async function loadData(){
+  if(!pools.length){
+    try{ applyData(await fetchBackup()); }catch(e){}
+  }
   try{
-    let data;
-    try{ data = await fetchLive(); }
-    catch(e){ data = await fetchBackup(); }
-    pools = data.pools;
-    document.getElementById("updated").textContent = "最後更新 " + data.updated_at;
-    document.getElementById("error").style.display = "none";
-    renderBoard();
-    if(document.getElementById("view-settings").style.display !== "none") renderSettings();
+    applyData(await fetchLive());
   }catch(e){
-    const err = document.getElementById("error");
-    err.style.display = "block";
-    err.textContent = "暫時攞唔到最新數據，請稍後再試。";
+    if(!pools.length){
+      const err = document.getElementById("error");
+      err.style.display = "block";
+      err.textContent = "暫時攞唔到最新數據，請稍後再試。";
+    }
   }
 }
 loadData();
