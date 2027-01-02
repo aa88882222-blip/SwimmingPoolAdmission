@@ -1,46 +1,46 @@
 {
- "updated_at": "2027-01-02 10:40",
+ "updated_at": "2027-01-02 17:35",
  "source": "康樂及文化事務署公眾游泳池實時入場人數",
  "pools": [
   {
    "district": "中西區",
    "name": "堅尼地城游泳池",
-   "status": "開放",
-   "capacity": 364,
-   "current": 213,
-   "available": 151
+   "status": "關閉",
+   "capacity": null,
+   "current": null,
+   "available": null
   },
   {
    "district": "中西區",
    "name": "中山紀念公園游泳池",
    "status": "開放",
    "capacity": 1041,
-   "current": 119,
-   "available": 922
+   "current": 0,
+   "available": 1041
   },
   {
    "district": "灣仔",
    "name": "摩理臣山游泳池",
-   "status": "開放",
-   "capacity": 900,
-   "current": 42,
-   "available": 858
+   "status": "關閉",
+   "capacity": null,
+   "current": null,
+   "available": null
   },
   {
    "district": "灣仔",
    "name": "維多利亞公園游泳池",
-   "status": "開放",
-   "capacity": 1037,
-   "current": 177,
-   "available": 860
+   "status": "關閉",
+   "capacity": null,
+   "current": null,
+   "available": null
   },
   {
    "district": "東區",
    "name": "港島東游泳池",
-   "status": "開放",
-   "capacity": 203,
-   "current": 91,
-   "available": 112
+   "status": "關閉",
+   "capacity": null,
+   "current": null,
+   "available": null
   },
   {
    "district": "東區",
@@ -53,10 +53,10 @@
   {
    "district": "東區",
    "name": "小西灣游泳池",
-   "status": "開放",
-   "capacity": 582,
-   "current": 155,
-   "available": 427
+   "status": "關閉",
+   "capacity": null,
+   "current": null,
+   "available": null
   },
   {
    "district": "南區",
@@ -71,8 +71,8 @@
    "name": "荔枝角公園游泳池",
    "status": "開放",
    "capacity": 1533,
-   "current": 315,
-   "available": 1218
+   "current": 131,
+   "available": 1402
   },
   {
    "district": "深水埗",
@@ -87,8 +87,8 @@
    "name": "深水埗公園游泳池",
    "status": "開放",
    "capacity": 833,
-   "current": 50,
-   "available": 783
+   "current": 4,
+   "available": 829
   },
   {
    "district": "九龍城",
@@ -101,34 +101,34 @@
   {
    "district": "九龍城",
    "name": "何文田游泳池",
-   "status": "開放",
-   "capacity": 156,
-   "current": 56,
-   "available": 100
+   "status": "關閉",
+   "capacity": null,
+   "current": null,
+   "available": null
   },
   {
    "district": "九龍城",
    "name": "九龍仔游泳池",
-   "status": "開放",
-   "capacity": 833,
-   "current": 128,
-   "available": 705
+   "status": "關閉",
+   "capacity": null,
+   "current": null,
+   "available": null
   },
   {
    "district": "黃大仙",
    "name": "摩士公園游泳池",
-   "status": "開放",
-   "capacity": 700,
-   "current": 262,
-   "available": 438
+   "status": "關閉",
+   "capacity": null,
+   "current": null,
+   "available": null
   },
   {
    "district": "黃大仙",
    "name": "斧山道游泳池",
    "status": "開放",
    "capacity": 453,
-   "current": 63,
-   "available": 390
+   "current": 17,
+   "available": 436
   },
   {
    "district": "觀塘",
@@ -151,24 +151,24 @@
    "name": "藍田游泳池",
    "status": "開放",
    "capacity": 582,
-   "current": 342,
-   "available": 240
+   "current": 303,
+   "available": 279
   },
   {
    "district": "油尖旺",
    "name": "九龍公園游泳池",
    "status": "開放",
    "capacity": 654,
-   "current": 346,
-   "available": 308
+   "current": 0,
+   "available": 654
   },
   {
    "district": "油尖旺",
    "name": "大角咀游泳池",
-   "status": "開放",
-   "capacity": 250,
-   "current": 36,
-   "available": 214
+   "status": "關閉",
+   "capacity": null,
+   "current": null,
+   "available": null
   },
   {
    "district": "葵青",
@@ -199,8 +199,8 @@
    "name": "青衣西南游泳池",
    "status": "開放",
    "capacity": 125,
-   "current": 125,
-   "available": null
+   "current": 70,
+   "available": 55
   },
   {
    "district": "荃灣",
@@ -215,16 +215,16 @@
    "name": "城門谷游泳池",
    "status": "開放",
    "capacity": 404,
-   "current": 371,
-   "available": 33
+   "current": 160,
+   "available": 244
   },
   {
    "district": "屯門",
    "name": "屯門游泳池",
    "status": "開放",
    "capacity": 541,
-   "current": 161,
-   "available": 380
+   "current": 162,
+   "available": 379
   },
   {
    "district": "屯門",
@@ -239,16 +239,16 @@
    "name": "屯門西北游泳池",
    "status": "開放",
    "capacity": 282,
-   "current": 193,
-   "available": 89
+   "current": 42,
+   "available": 240
   },
   {
    "district": "元朗",
    "name": "元朗游泳池",
    "status": "開放",
    "capacity": 700,
-   "current": 131,
-   "available": 569
+   "current": 76,
+   "available": 624
   },
   {
    "district": "元朗",
@@ -263,24 +263,24 @@
    "name": "屏山天水圍游泳池",
    "status": "開放",
    "capacity": 250,
-   "current": 142,
-   "available": 108
+   "current": 94,
+   "available": 156
   },
   {
    "district": "元朗",
    "name": "天秀路游泳池",
    "status": "開放",
    "capacity": 426,
-   "current": 94,
-   "available": 332
+   "current": 111,
+   "available": 315
   },
   {
    "district": "北區",
    "name": "粉嶺游泳池",
    "status": "開放",
    "capacity": 800,
-   "current": 95,
-   "available": 705
+   "current": 112,
+   "available": 688
   },
   {
    "district": "北區",
@@ -303,24 +303,24 @@
    "name": "東昌街游泳池",
    "status": "開放",
    "capacity": 618,
-   "current": 256,
-   "available": 362
+   "current": 211,
+   "available": 407
   },
   {
    "district": "沙田",
    "name": "沙田賽馬會游泳池",
    "status": "開放",
    "capacity": 830,
-   "current": 73,
-   "available": 757
+   "current": 62,
+   "available": 768
   },
   {
    "district": "沙田",
    "name": "顯田游泳池",
    "status": "開放",
    "capacity": 450,
-   "current": 199,
-   "available": 251
+   "current": 105,
+   "available": 345
   },
   {
    "district": "沙田",
@@ -335,8 +335,8 @@
    "name": "將軍澳游泳池",
    "status": "開放",
    "capacity": 416,
-   "current": 167,
-   "available": 249
+   "current": 63,
+   "available": 353
   },
   {
    "district": "西貢",
@@ -359,8 +359,8 @@
    "name": "東涌游泳池",
    "status": "開放",
    "capacity": 833,
-   "current": 147,
-   "available": 686
+   "current": 209,
+   "available": 624
   }
  ]
 }
